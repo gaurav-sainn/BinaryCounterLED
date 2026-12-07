@@ -1,0 +1,100 @@
+# Reading pref.tcl
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do binary_counter_led_run_msim_rtl_verilog.do
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# ** Warning: (vdel-134) Unable to remove locked optimized design "_opt1".  Locker is SM-T460S-004@DESKTOP-279QETN.
+# vlib rtl_work
+# ** Warning: (vlib-34) Library already exists at "rtl_work".
+# Errors: 0, Warnings: 1
+# vmap work rtl_work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work rtl_work 
+# ** Note: (vmap-220) 'c:/quartus/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# Copying c:/quartus/questa_fse/win64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# 
+# vlog  -work work +incdir+C:/quartus\ prime\ projects/BinaryCounterLED {C:/quartus prime projects/BinaryCounterLED/binary_counter_led.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 10:32:39 on Sep 04,2026
+# vlog -reportprogress 300 -work work "+incdir+C:/quartus prime projects/BinaryCounterLED" C:/quartus prime projects/BinaryCounterLED/binary_counter_led.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module binary_counter_led
+# 
+# Top level modules:
+# 	binary_counter_led
+# End time: 10:32:39 on Sep 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vlog  -work work +incdir+C:/quartus\ prime\ projects/BinaryCounterLED {C:/quartus prime projects/BinaryCounterLED/binary_counter_led_tb.v}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 10:32:39 on Sep 04,2026
+# vlog -reportprogress 300 -work work "+incdir+C:/quartus prime projects/BinaryCounterLED" C:/quartus prime projects/BinaryCounterLED/binary_counter_led_tb.v 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module binary_counter_led_tb
+# 
+# Top level modules:
+# 	binary_counter_led_tb
+# End time: 10:32:39 on Sep 04,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  binary_counter_led
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" binary_counter_led 
+# Start time: 10:32:39 on Sep 04,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.binary_counter_led(fast)
+# 
+# add wave *
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SM-T460S-004  Hostname: DESKTOP-279QETN  ProcessID: 6664
+#           Attempting to use alternate WLF file "./wlft7jbix6".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlft7jbix6
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+vsim -voptargs=+acc work.binary_counter_led work.binary_counter_led_tb
+# End time: 10:33:10 on Sep 04,2026, Elapsed time: 0:00:31
+# Errors: 0, Warnings: 3
+# ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
+# vsim -voptargs="+acc" work.binary_counter_led work.binary_counter_led_tb 
+# Start time: 10:33:10 on Sep 04,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.binary_counter_led(fast)
+# Loading work.binary_counter_led_tb(fast)
+# Loading work.binary_counter_led(fast__1)
+add wave -position insertpoint sim:/binary_counter_led_tb/DUT/*
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+#           File in use by: SM-T460S-004  Hostname: DESKTOP-279QETN  ProcessID: 6664
+#           Attempting to use alternate WLF file "./wlftzze3ee".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+#           Using alternate file: ./wlftzze3ee
+run
+# ** Note: $stop    : C:/quartus prime projects/BinaryCounterLED/binary_counter_led_tb.v(29)
+#    Time: 550 ns  Iteration: 0  Instance: /binary_counter_led_tb
+# Break in Module binary_counter_led_tb at C:/quartus prime projects/BinaryCounterLED/binary_counter_led_tb.v line 29
+# End time: 12:50:26 on Sep 04,2026, Elapsed time: 2:17:16
+# Errors: 0, Warnings: 3

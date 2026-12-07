@@ -1,0 +1,1 @@
+c:/quartus/questa_fse/win64/VisualizerRls/bin/viscom.exe -nolock -quiet -jmem_size 65536 work.binary_counter_led work.binary_counter_led_tb -quiet -auto_acc_if_foreign -work work +acc -allow_unnamed -o _opt1 -id 1-e4a7a0201ed5-6a97c8ef-e-1a08 +__betafsm
